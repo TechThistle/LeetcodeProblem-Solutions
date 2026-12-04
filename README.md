@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/2418-sort-the-people) |
+| [3884-first-matching-character-from-both-ends](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Function
 |  |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1089-duplicate-zeros](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/1089-duplicate-zeros) |
 | [1768-merge-strings-alternately](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Database
 |  |
 | ------- |
