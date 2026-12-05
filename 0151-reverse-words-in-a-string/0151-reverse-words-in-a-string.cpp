@@ -1,0 +1,37 @@
+class Solution {
+public:
+    string reverseWords(string s) {
+        vector<string> v;
+        string w="";
+        for(int i=0; i<s.size(); i++)
+        {
+            if(s[i]!=' ')
+            {
+                w+=s[i];
+            }
+            else
+            {
+                if(w!="")
+                {
+                    v.push_back(w);
+                    w="";
+                }
+            }
+        }
+        if(w!="")
+        {
+            v.push_back(w);
+        }
+        reverse(v.begin(), v.end());
+        string ans="";
+        for(int i=0; i<v.size(); i++)
+        {
+            ans+=v[i];
+            if(i!=v.size()-1)
+            {
+                ans+=" ";
+            }
+        }
+        return ans;
+    }
+};
