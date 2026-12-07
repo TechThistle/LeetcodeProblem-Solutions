@@ -3,24 +3,22 @@ public:
     bool isSubsequence(string s, string t) {
         int n=s.size();
         int m=t.size();
-        int k=0;
-        for(int i=0; i<n; i++)
+        int i=0, j=0;
+        while(i<n && j<m)
         {
-            bool found =false;
-            for(int j=k; j<m; j++)
+            if(s[i]==t[j])
             {
-                if(s[i]==t[j])
-                {
-                    found=true;
-                    k=j+1;
-                    break;
-                }
+                i++;
             }
-            if(found==false)
-            {
-                return false;
-            }
+            j++;
         }
-        return true;
+        if(i==n)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 };
