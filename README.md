@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0443-string-compression) |
 | [0572-subtree-of-another-tree](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0709-to-lower-case](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0709-to-lower-case) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0394-decode-string](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0735-asteroid-collision](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0735-asteroid-collision) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0024-swap-nodes-in-pairs) |
+| [0394-decode-string](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/0394-decode-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/TechThistle/LeetcodeProblem-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
